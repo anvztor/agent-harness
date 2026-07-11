@@ -1,0 +1,13 @@
+{
+  "name": "agent-harness",
+  "owner": {
+    "name": "anvztor"
+  },
+  "plugins": [
+    {
+      "name": "agent-harness",
+      "source": "./",
+      "description": "Multi-model agent harness: Claude orchestrates, Codex executes, adversarial cross-model review, model fallback."
+    }
+  ]
+}
